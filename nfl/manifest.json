@@ -1,50 +1,50 @@
 {
- "pulled": "2026-12-03T14:00:28.092504+00:00",
- "date": "2026-12-03",
+ "pulled": "2026-12-06T14:00:29.031098+00:00",
+ "date": "2026-12-06",
  "week": 13,
  "files": {
   "ecr-QB.json": {
-   "bytes": 49463,
-   "records": 57
+   "bytes": 69429,
+   "records": 63
   },
   "ecr-RB.json": {
-   "bytes": 85227,
-   "records": 98
+   "bytes": 115636,
+   "records": 111
   },
   "ecr-TE.json": {
-   "bytes": 55567,
-   "records": 64
+   "bytes": 90721,
+   "records": 98
   },
   "ecr-WR.json": {
-   "bytes": 110369,
-   "records": 127
+   "bytes": 179056,
+   "records": 180
   },
   "ecr-idp-DB.json": {
-   "bytes": 113866,
-   "records": 147
+   "bytes": 172896,
+   "records": 208
   },
   "ecr-idp-DL.json": {
-   "bytes": 115556,
-   "records": 148
+   "bytes": 190531,
+   "records": 232
   },
   "ecr-idp-LB.json": {
-   "bytes": 105118,
-   "records": 135
+   "bytes": 170951,
+   "records": 203
   },
   "injuries.json": {
-   "bytes": 269978,
+   "bytes": 294375,
    "records": 6
   },
   "news.json": {
-   "bytes": 12342,
+   "bytes": 14073,
    "records": 7
   },
   "projections-ros.json": {
-   "bytes": 159210,
-   "records": 382
+   "bytes": 159445,
+   "records": 383
   },
   "projections-season.json": {
-   "bytes": 224316,
+   "bytes": 224318,
    "records": 545
   },
   "projections-week1.json": {
@@ -64,8 +64,8 @@
    "records": 565
   },
   "projections-week13.json": {
-   "bytes": 237659,
-   "records": 595
+   "bytes": 229259,
+   "records": 575
   },
   "projections-week2.json": {
    "bytes": 215471,
